@@ -1,0 +1,42 @@
+ SOC Analyst - Alert Triage & Incident Response
+
+SOC alert investigation and triage - simulated enterprise environment.
+
+Performance
+- Alerts Investigated: 32
+- True Positive Identification: 100%
+- False Positive Identification: 95%
+- Mean Time to Resolve (MTTR): 2 minutes
+- Mean Dwell Time: 14 minutes
+- Verdict: Excellent
+
+Live Results: [https://tryhackme.com/soc-sim/public-summary/ac6d518cec4c0c5be81aed61b72630d1f8f24cfe3fa4c0e830861d289254162927263921d43c0c73c8d34beb976af14c]
+
+Scenario 1: Data Exfiltration via DNS Tunneling
+
+**Host:** win-3450
+**User:** michael.ascot
+**Attack Chain:**
+
+1. **Initial Access / Discovery:** PowerShell execution
+2. **Drive Mapping:** `net.exe use Z: \\FILESRV-01\SSF-FinancialRecords`
+3. **Data Staging:** `Robocopy.exe Z:\ -> C:\Users\michael.ascot\downloads\exfiltration /E`
+4. **Exfiltration:** `nslookup.exe` DNS tunneling to `haz4rdw4re.io`
+5. **Cleanup:** `net.exe use Z: /delete`
+
+**Impact:** Sensitive Financial Records from FILESRV-01 were staged and exfiltrated via DNS. Immediate host isolation, credential reset, and domain blocking required.
+
+**Response:** Host isolated, malicious processes terminated, `haz4rdw4re.io` blocked, exfiltration folder preserved for forensics, credential reset and AD hunt for lateral movement.
+
+ Skills Demonstrated
+- Alert Triage (True Positive vs False Positive)
+- Attack Chain Correlation
+- DNS Tunneling / Exfiltration Analysis
+- PowerShell, Robocopy, net.exe Abuse Detection
+- Incident Escalation & Remediation
+- Business Impact Assessment
+
+Lessons Learned
+- Correlate alerts by Parent PID (3728) and host, not in isolation
+- Low severity does not mean False Positive - Robocopy staging was part of active exfiltration
+- Always add business context: what data / system was at risk and why that target matters
