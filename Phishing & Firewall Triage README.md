@@ -40,5 +40,44 @@ Triaged 4 SOC alerts in the TryHackMe SOC Simulator. Investigated phishing email
 - Incident Classification
 - Escalation & Remediation
 
-## Screenshots
-Screenshots of results are in this repo.
+<img width="604" height="432" alt="image" src="https://github.com/user-attachments/assets/efee2efb-a62b-47c7-adfe-5bef0fcc05af" />
+
+<img width="546" height="355" alt="image" src="https://github.com/user-attachments/assets/beec931a-009c-4ad6-993c-c856a746a598" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
