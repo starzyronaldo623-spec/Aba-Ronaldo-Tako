@@ -45,4 +45,4 @@ Course 6 - Sound the Alarm: Detection and Response
 
 Contact
 - GitHub: Aba-Ronaldo-Tako
-- LinkedIn: Add your LinkedIn link here
+- LinkedIn: https://www.linkedin.com/in/aba-ronaldo-b6785a407/
