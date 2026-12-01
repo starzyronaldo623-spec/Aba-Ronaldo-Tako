@@ -44,5 +44,5 @@ Course 6 - Sound the Alarm: Detection and Response
 - Final Capstone Project
 
 Contact
-- GitHub: Aba-Ronaldo-Tako
+
 - LinkedIn: https://www.linkedin.com/in/aba-ronaldo-b6785a407/
