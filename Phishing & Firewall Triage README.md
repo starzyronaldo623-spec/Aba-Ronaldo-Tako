@@ -45,7 +45,7 @@ Triaged 4 SOC alerts in the TryHackMe SOC Simulator. Investigated phishing email
 <img width="546" height="355" alt="image" src="https://github.com/user-attachments/assets/beec931a-009c-4ad6-993c-c856a746a598" />
 
 
-
+**Verified TryHackMe Result:** [View Public Summary](https://tryhackme.com/soc-sim/public-summary/3460fb910948f83466f0a7c45c6cf896dff6e8d1f2228289526b61581fe3677df92d44a1f326d7df367a7726ce82624c)
 
 
 
