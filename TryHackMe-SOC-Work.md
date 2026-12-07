@@ -72,7 +72,9 @@ All 5 classified correctly.
 
 RESULT LINhttps://tryhackme.com/soc-sim/public-summary/ac6d518cec4c0c5be81aed61b72630d1f8f24cfe3fa4c0e830861d289254162927263921d43c0c73c8d34beb976af14cK; 
 
+<img width="472" height="455" alt="image" src="https://github.com/user-attachments/assets/0c99bf1e-aed6-4597-b0a8-b9b9054dc40c" />
 
+<img width="480" height="397" alt="image" src="https://github.com/user-attachments/assets/8660201a-ef8d-4673-948a-6823a6231045" />
 
 
 
